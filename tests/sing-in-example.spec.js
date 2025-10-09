@@ -6,7 +6,7 @@ test.describe("Authentication", () => {
     await page.goto("https://fascinating-syrniki-feed78.netlify.app/register");
 
     const randomID = Math.floor(Math.random() * 1000000);
-    console.log("randomID", randomID);
+
     const userEmail = `testStudent_${randomID}@stud.noroff.no`;
     const userName = `testStudent_${randomID}`;
     const userPassword = `Pa55W0rd!1234`;
